@@ -1,0 +1,87 @@
+.desc {
+    border: 2px solid grey;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 10px;
+}
+
+.heading {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.8;
+    color: black;
+    text-align: left;
+}
+
+.box {
+    width: 850px;
+    height: 100px;
+    border: 1px solid grey;
+    padding-top: 50px;
+    text-align: center;
+    margin: 20px;
+
+}
+
+.square {
+    margin-left: 30px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.do {
+    width: 250px;
+    height: 177px;
+    border: 1px solid rgb(5, 4, 4);
+    padding: 50px;
+}
+
+.containers {
+    margin-top: 20px;
+    margin-left: 30px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.container1 {
+    width: 786px;
+    height: 300px;
+    border: 1px solid rgb(13, 13, 13);
+    padding: 10px;
+
+}
+
+.container2 {
+    width: 420px;
+    height: 250px;
+    border: 1px solid rgb(13, 13, 14);
+    padding: 10px;
+}
+
+p {
+    text-align: center;
+}
+
+table,
+th,
+td {
+    border: 2px solid black;
+}
+
+.dg {
+    border: 1px solid black;
+    width: 300px;
+    height: 100px;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.bgs {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    gap: 60px;
+}
